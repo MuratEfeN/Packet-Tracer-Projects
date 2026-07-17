@@ -83,6 +83,6 @@ If you find a bug or want to suggest an improvement, feel free to open an **Issu
 ## 👤 Author
 
 **Murat Efe Nalbant**  
-*Network Enthusiast & IT Professional*
+*Network Engineering Student & Enthusiast*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/murat-efe-nalbant-554495332/)
