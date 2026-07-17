@@ -3,7 +3,7 @@
 ![Ağ Topolojisi](images/topology.png)
 
 ## Mimarinin Özeti
-Bu projede, tek bir fiziksel hat üzerinden Router-on-a-Stick (ROAS) yöntemi kullanılarak Inter-VLAN yönlendirme gerçekleştirilmiştir. `router_roas.txt` yapılandırmasında görüldüğü üzere, Router'ın `GigabitEthernet0/0` arayüzü altında `0.10` (192.168.10.1) ve `0.20` (192.168.20.1) alt arayüzleri (sub-interfaces) oluşturularak 802.1Q kapsüllemesi ile yönlendirme sağlanmıştır. Yönlendirme işlevinin yanı sıra, Core (Switch 3) ve Access (Switch 4, Switch 5) switch'lerinde Layer 2 düzeyinde kapsamlı siber güvenlik sıkılaştırması (hardening) politikaları uygulanmıştır.
+Bu projede, tek bir fiziksel hat üzerinden Router-on-a-Stick (ROAS) yöntemi kullanılarak Inter-VLAN yönlendirme gerçekleştirilmiştir. `router_roas.cfg` yapılandırmasında görüldüğü üzere, Router'ın `GigabitEthernet0/0` arayüzü altında `0.10` (192.168.10.1) ve `0.20` (192.168.20.1) alt arayüzleri (sub-interfaces) oluşturularak 802.1Q kapsüllemesi ile yönlendirme sağlanmıştır. Yönlendirme işlevinin yanı sıra, Core (Switch 3) ve Access (Switch 4, Switch 5) switch'lerinde Layer 2 düzeyinde kapsamlı siber güvenlik sıkılaştırması (hardening) politikaları uygulanmıştır.
 
 ## VLAN Envanter Tablosu
 
@@ -15,7 +15,7 @@ Bu projede, tek bir fiziksel hat üzerinden Router-on-a-Stick (ROAS) yöntemi ku
 | **VLAN 573**| Blackhole/Parking| N/A | Ağda kullanılmayan tüm boş portların (Örn: `Fa0/5`'ten `Fa0/24`'e kadar ve `Gig` portları) tecrit edildiği alan. |
 
 ## Uygulanan Layer 2 Güvenlik Sıkılaştırmaları
-Projedeki `sw3_core.txt`, `sw4_access.txt` ve `sw5_access.txt` dosyaları incelendiğinde aşağıdaki güvenlik adımlarının titizlikle uygulandığı görülmektedir:
+Projedeki `sw3_core.cfg`, `sw4_access.cfg` ve `sw5_access.cfg` dosyaları incelendiğinde aşağıdaki güvenlik adımlarının titizlikle uygulandığı görülmektedir:
 
 *   **Varsayılan VLAN 1'in Terk Edilmesi:** VLAN hopping saldırılarını engellemek amacıyla VLAN 1 tamamen devreden çıkarılmış, `Vlan1` arayüzü tüm cihazlarda kapatılmıştır (`shutdown`).
 *   **Statik Trunk ve DTP'nin Engellenmesi:** Trunk bağlantılarında (Örn: `Fa0/1`, `Fa0/2`, `Fa0/3`) dinamik DTP anlaşmaları kapatılmış ve `switchport mode trunk` komutuyla hatlar statik olarak trunk yapılmıştır.

@@ -79,16 +79,16 @@ dhcp-relay-agent-lab/
 ├── topology/
 │   └── topology.png
 ├── configs/
-│   ├── router0.txt
-│   ├── router1.txt
-│   ├── router2.txt
-│   └── dhcp-server.txt
+│   ├── router0.cfg
+│   ├── router1.cfg
+│   ├── router2.cfg
+│   └── dhcp-server.cfg
 ├── README.md
 └── LICENSE
 ```
 
 ## Notes
-- Packet Tracer DHCP servers do not support CLI-based configuration. For this reason, DHCP settings are documented in `dhcp-server.txt`.
+- Packet Tracer DHCP servers do not support CLI-based configuration. For this reason, DHCP settings are documented in `dhcp-server.cfg`.
 - This lab focuses on fundamental DHCP and routing concepts, not security mechanisms such as DHCP Snooping or ACLs.
 
 ## Possible Improvements

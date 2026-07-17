@@ -20,6 +20,10 @@ This repository contains a collection of Cisco CCNA level lab scenarios, configu
 * **Topics:** DHCP Relay Agent (`ip helper-address`), OSPF, Centralized DHCP Server.
 * **Summary:** Demonstrates how to configure a router to forward DHCP requests from local subnets to a centralized DHCP server located in a remote subnet.
 
+### 5. [Enterprise Inter-VLAN Routing & Hardened WAN/LAN Architecture](./inter_vlan_static_routing_lab/)
+* **Topics:** Inter-VLAN Routing, Static/Default Routing, Layer 2 Hardening, WAN Point-to-Point.
+* **Summary:** Simulates a complete enterprise architecture with internal VLAN routing, hardened switches, and static routes pointing to an ISP and remote loopback servers.
+
 ## How to Use
 1. Clone this repository to your local machine.
 2. Ensure you have **Cisco Packet Tracer** installed (Version 8.0 or higher recommended).
