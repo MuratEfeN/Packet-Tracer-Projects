@@ -18,6 +18,7 @@ Each laboratory within this repository focuses on critical networking concepts r
   - [3. LACP Etherchannel](#3-scalable-campus-network-lacp-etherchannel-implementation)
   - [4. DHCP Relay Agent](#4-dhcp-relay-agent--packet-tracer-lab)
   - [5. Enterprise Inter-VLAN Routing](#5-enterprise-inter-vlan-routing--hardened-wanlan-architecture)
+  - [6. IP Default Gateway Configuration](#6-ip-default-gateway-configuration-on-layer-2-switches)
 - [How to Use](#-how-to-use)
 - [Project Structure](#-project-structure)
 - [License & Contribution](#-license--contribution)
@@ -46,6 +47,10 @@ Each laboratory within this repository focuses on critical networking concepts r
 ### 5. [Enterprise Inter-VLAN Routing & Hardened WAN/LAN Architecture](./inter-vlan-static-routing-lab/)
 * **🔑 Key Technologies:** `Inter-VLAN Routing`, `Static & Default Routing`, `Layer 2 Hardening`, `WAN Point-to-Point`.
 * **📖 Summary:** Simulates a complete enterprise architecture with internal VLAN routing, hardened switches, and static routes pointing to an ISP and remote loopback servers.
+
+### 6. [IP Default Gateway Configuration on Layer 2 Switches](./ip-default-gateway/)
+* **🔑 Key Technologies:** `IP Default-Gateway`, `Remote Management`, `VTY (Telnet/SSH)`.
+* **📖 Summary:** Demonstrates the importance of configuring a default gateway on a Layer 2 switch to enable remote management from different subnets.
 
 ---
 
